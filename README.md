@@ -4,7 +4,7 @@
   <img src="figures/overview.png" width="800">
 </p>
 
-**CoRTeX** (**Co**rtical **R**ecurrent **T**rajectory e**X**change) is a region-resolved recurrent architecture for fMRI.
+Official implementation of **CoRTeX** (**Co**rtical **R**ecurrent **T**rajectory e**X**change), a region-resolved recurrent architecture for fMRI.
 
 We evaluate CoRTeX on task-fMRI stimulus classification (**NSD**) and resting-state fMRI disease diagnosis (**ABIDE**, **COBRE**).
 
